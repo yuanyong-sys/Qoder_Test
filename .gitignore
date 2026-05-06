@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+frontend/dist/
+frontend/build/
+backend/todo-backend
+
+# Logs
+*.log
+backend/backend.log
+frontend/frontend.log
+
+# Database
+backend/todos.db
+*.db
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Qoder
+.qoder/
